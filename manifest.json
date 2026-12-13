@@ -1,0 +1,60 @@
+{
+  "schema_version": "4.0",
+  "slug": "bqml-executive-scenario-blitz",
+  "name": "BQML-Executive-Scenario-Blitz",
+  "platform": "bigquery_data",
+  "niche": "Executive BI & Strategic Planning Simulation",
+  "pitch_summary": "Transform raw BigQuery data into board-ready 'What-If' financial scenarios in 10 seconds, saving 15+ hours of manual Excel modeling per week and accelerating strategic decision-making by 40%.",
+  "price_display": "R$ 149,90/mês (Pro) | R$ 49,90/mês (Starter)",
+  "actions": [
+    "simulate_revenue_scenario",
+    "generate_board_summary",
+    "export_whatsapp_insight"
+  ],
+  "sample_payload": {
+    "base_monthly_revenue": 2500000,
+    "growth_rate_pct": 5.5,
+    "churn_rate_pct": 2.1,
+    "cogs_margin_pct": 65.0,
+    "scenario_type": "aggressive_expansion",
+    "time_horizon_months": 12,
+    "include_tax_impact": true
+  },
+  "scopes": [],
+  "payment_url": "https://buy.stripe.com/cNi8wR7c57Ca0hK5bZ9N52U",
+  "value_hook": "See your 12-month P&L impact of a 5% price increase in 10 seconds — no login, no API keys, just paste your numbers.",
+  "aha_metric_label": "Projected Net Profit Impact (12-Mo)",
+  "free_tier_limit": "3 scenario simulations/day",
+  "paywall_trigger": "Click 'Generate Board-Ready PDF' or 'Share via WhatsApp' after the 3rd free simulation",
+  "pricing_anchor_roi": "R$ 149,90/mo vs. R$ 4,500+ saved in analyst hours (15 hrs x R$ 300/hr) + faster strategic execution ROI",
+  "faq_items": [
+    {
+      "question": "Preciso configurar API key ou OAuth para testar o BQML-Executive-Scenario-Blitz?",
+      "answer": "Não. Você pode rodar a simulação interativa do BQML-Executive-Scenario-Blitz em menos de 10 segundos sem login ou chave de API, e conectar sua conta Google Cloud BigQuery AI/ML & Executive BI depois apenas se quiser automação contínua."
+    },
+    {
+      "question": "Como o BQML-Executive-Scenario-Blitz gera retorno financeiro no dia a dia?",
+      "answer": "Transform raw BigQuery data into board-ready 'What-If' financial scenarios in 10 seconds, saving 15+ hours of manual Excel modeling per week and accelerating strategic decision-making by 40%. O plano R$ 149,90/mês (Pro) | R$ 49,90/mês (Starter) costuma se pagar já na primeira divergência ou perda evitada."
+    },
+    {
+      "question": "Posso cancelar ou testar gratuitamente com PIX / cartão?",
+      "answer": "Sim. Você começa no teste gratuito imediato e pode liberar acesso Pro via PIX Copia-e-Cola ou cartão com cancelamento em 1 clique."
+    }
+  ],
+  "seo_keywords": [
+    "bigquery what-if analysis tool",
+    "cfo financial scenario simulator",
+    "timesfm 2.0 revenue forecasting",
+    "instant board meeting financial model",
+    "bigquery ai generate table use case"
+  ],
+  "whatsapp_share_text": "🚀 Just ran a 'What-If' on our revenue model and found a R$ 1.2M opportunity in 10 seconds. Try it free: [Link] No login needed. #FinOps #BigQuery",
+  "critic_score": 86,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 19,
+    "organic_seo_whatsapp_viral": 17,
+    "daily_weekly_retention": 12,
+    "low_marketplace_gatekeeping": 20
+  }
+}
